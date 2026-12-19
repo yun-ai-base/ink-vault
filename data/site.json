@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-19",
+  "title": "墨匣",
+  "subtitle": "一册手记的六卷人间",
+  "en": "INK VAULT",
+  "tagline": "字里行间，安顿身心。",
+  "description": "三十页手写札记的数字化归档：六卷、八维、可检索、可溯源、可持续生长的私人认知图谱。",
+  "repo": "https://github.com/yun-ai-base/ink-vault",
+  "pagesUrl": "https://yun-ai-base.github.io/ink-vault/",
+  "privacy": "仅公开文字转录，手稿原始照片未收录于仓库。",
+  "texts": {
+    "heroLead": "一册写在横线与页眉之间的私人认知操作系统：有压力激素的生理账本，有租售比与宏观经济，也有具身智能的产业拆解，以及半是烟火、半是禅的旧诗与偈子。",
+    "aboutLead": "《墨匣》把三十页手写手记转成一套可读、可查、可增补的双语式数字馆藏。名字取“砚匣藏墨”之意：字迹会淡，想法应当留下来。",
+    "colophonLead": "行草手写无法保证百分之百零歧义。本站采取逐页双遍校对：拿不准的字以“□”留白，存疑的出处与释读集中记在这里，等你日后补正。"
+  },
+  "volumes": [
+    {
+      "id": "mind",
+      "order": 1,
+      "name": "心性",
+      "en": "MIND",
+      "seal": "性",
+      "color": "#6F9C99",
+      "desc": "情绪的生理机制与内在秩序：皮质醇、五羟色胺、大五人格，以及焦虑、沉没成本与课题分离。",
+      "motto": "认识自己，是舒适地活在概率里的第一步。"
+    },
+    {
+      "id": "world",
+      "order": 2,
+      "name": "处世",
+      "en": "WORLD",
+      "seal": "世",
+      "color": "#B8934F",
+      "desc": "社交边界、课题分离、幸运者特质、效应与内卷，以及顺势而为的处世札记。",
+      "motto": "对客观世界无比尊重，对真实内心无比坚守。"
+    },
+    {
+      "id": "wealth",
+      "order": 3,
+      "name": "财商",
+      "en": "WEALTH",
+      "seal": "财",
+      "color": "#52707C",
+      "desc": "租售比、四流与 3A、信息差、宏观周期与土地财政的商业观察。",
+      "motto": "沉没成本不参与重大决策。"
+    },
+    {
+      "id": "tech",
+      "order": 4,
+      "name": "科技",
+      "en": "TECH",
+      "seal": "科",
+      "color": "#738F76",
+      "desc": "具身智能的四大系统、大小脑架构、感知执行与产业链价值分布。",
+      "motto": "先看清系统，再谈价值。"
+    },
+    {
+      "id": "poetry",
+      "order": 5,
+      "name": "诗文",
+      "en": "POETRY",
+      "seal": "诗",
+      "color": "#8C7F9D",
+      "desc": "古诗词、旧典与案头小品：从哭李商隐到荷风茶烟，抄的是句子，照的是心境。",
+      "motto": "一本书看两遍可能有新感悟，但不会有新结局。"
+    },
+    {
+      "id": "zen",
+      "order": 6,
+      "name": "禅思",
+      "en": "ZEN",
+      "seal": "禅",
+      "color": "#8A6F5A",
+      "desc": "道德经、命理口诀、禅偈与修身词：在出世与入世之间，找一套安顿身心的说法。",
+      "motto": "为学日益，为道日损。"
+    }
+  ],
+  "forms": [
+    "清单",
+    "科学笔记",
+    "模型框架",
+    "商业观察",
+    "古诗词",
+    "禅思偈语",
+    "生活散文",
+    "处世札记"
+  ],
+  "conceptCategories": [
+    { "id": "mind", "name": "心智科学", "en": "MIND", "color": "#6F9C99", "desc": "心理学、神经机制与认知偏差" },
+    { "id": "wealth", "name": "商业财经", "en": "WEALTH", "color": "#52707C", "desc": "商业模式、宏观周期与资产逻辑" },
+    { "id": "tech", "name": "科技产业", "en": "TECH", "color": "#738F76", "desc": "具身智能、定位技术与思想实验" },
+    { "id": "thought", "name": "效应法则", "en": "LAWS", "color": "#B8934F", "desc": "被反复引用的社会心理效应与定律" },
+    { "id": "east", "name": "东方智慧", "en": "EAST", "color": "#8A6F5A", "desc": "儒释道、经典与民间命理口诀" }
+  ],
+  "nav": [
+    { "id": "home", "label": "卷首", "seal": "首", "path": "#/" },
+    { "id": "volumes", "label": "六卷", "seal": "卷", "path": "#/volumes" },
+    { "id": "concepts", "label": "词条", "seal": "鉴", "path": "#/concepts" },
+    { "id": "book", "label": "全册", "seal": "册", "path": "#/book" },
+    { "id": "colophon", "label": "校勘", "seal": "校", "path": "#/colophon" },
+    { "id": "about", "label": "关于", "seal": "记", "path": "#/about" }
+  ],
+  "mobileNav": ["home", "volumes", "concepts", "book", "about"]
+}

@@ -1,0 +1,114 @@
+/* =========================================================
+   墨匣 · 设计变量
+   主题：青瓷月色（月白 · 天青 · 青灰 · 鎏金）
+   ========================================================= */
+
+:root {
+  color-scheme: light;
+
+  /* 字体 */
+  --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+  --font-sans: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-kai: "Kaiti SC", "STKaiti", "KaiTi", "Songti SC", serif;
+
+  /* 纸面与墨色 */
+  --bg: #F1F5F3;
+  --bg-deep: #E8EFEC;
+  --paper: #FBFCFA;
+  --paper-2: #F3F7F4;
+  --paper-3: #EBF2EE;
+  --ink: #1C2B2B;
+  --ink-2: #334948;
+  --ink-3: #5F7673;
+  --ink-4: #8EA09C;
+  --ink-inverse: #F6FAF8;
+
+  /* 青瓷 */
+  --celadon: #7FA8A2;
+  --celadon-2: #5C8B85;
+  --celadon-deep: #2F5C58;
+  --celadon-pale: #DCE9E5;
+  --celadon-wash: #E8F1EE;
+
+  /* 鎏金 */
+  --gold: #B59456;
+  --gold-2: #99793D;
+  --gold-pale: #EFE4CD;
+  --gold-wash: #F7F1E5;
+
+  /* 朱砂（极小面积点睛：印、待校、提示） */
+  --seal: #A65B4B;
+  --seal-wash: #F5E7E2;
+
+  /* 线与影 */
+  --line: rgba(38, 68, 66, 0.12);
+  --line-2: rgba(38, 68, 66, 0.2);
+  --line-strong: rgba(38, 68, 66, 0.34);
+  --shadow-sm: 0 2px 10px rgba(27, 58, 55, 0.05);
+  --shadow-md: 0 16px 44px rgba(27, 58, 55, 0.08);
+  --shadow-lg: 0 34px 90px rgba(10, 36, 34, 0.18);
+
+  /* 月色 */
+  --moon-1: #FAFDFB;
+  --moon-2: #D5E6E0;
+  --moon-3: #A7C7C0;
+  --moon-4: #7FA29C;
+  --moon-glow: rgba(127, 168, 162, 0.26);
+  --moon-ring: rgba(155, 121, 61, 0.36);
+
+  /* 尺度 */
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+  --top-h: 64px;
+  --rail-w: 92px;
+  --dock-h: 66px;
+  --content-max: 1120px;
+  --page-pad: clamp(20px, 4vw, 56px);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0C1617;
+  --bg-deep: #0A1314;
+  --paper: #132123;
+  --paper-2: #17292B;
+  --paper-3: #1C3032;
+  --ink: #E5EDE8;
+  --ink-2: #C2D3CD;
+  --ink-3: #93A8A3;
+  --ink-4: #6E8680;
+  --ink-inverse: #0F1B1C;
+
+  --celadon: #8CB6AF;
+  --celadon-2: #A8CCC5;
+  --celadon-deep: #B9D9D2;
+  --celadon-pale: #1C3435;
+  --celadon-wash: #152A2B;
+
+  --gold: #D2B174;
+  --gold-2: #E3C78F;
+  --gold-pale: #2D2A20;
+  --gold-wash: rgba(210, 177, 116, 0.09);
+
+  --seal: #D48170;
+  --seal-wash: rgba(212, 129, 112, 0.13);
+
+  --line: rgba(190, 220, 212, 0.13);
+  --line-2: rgba(190, 220, 212, 0.22);
+  --line-strong: rgba(190, 220, 212, 0.38);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 34px 90px rgba(0, 0, 0, 0.55);
+
+  --moon-1: #244345;
+  --moon-2: #173032;
+  --moon-3: #0F2325;
+  --moon-4: #0A191A;
+  --moon-glow: rgba(140, 182, 175, 0.16);
+  --moon-ring: rgba(210, 177, 116, 0.34);
+}
